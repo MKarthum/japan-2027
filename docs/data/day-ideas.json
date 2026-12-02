@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-21",
+  "updated": "2026-12-02",
   "status": "Illustrative kombinasjoner, ikke vedtatte reisedager",
   "intro": "Dette er geografisk logiske forslag. De viser hva som kan kombineres – ikke oppgaver som skal gjennomføres. Ved billetter, vær eller dagsform flyttes forslagene enkelt.",
   "choicePolicy": {
@@ -70,6 +70,20 @@
       "optionalPlaceIds": [],
       "logic": "teamLab Borderless i Azabudai Hills og Tokyo Tower i Minato ligger nær hverandre. Ettermiddag på museet kan kombineres med tårnet i skumringen.",
       "watch": "teamLab har tidsbestemte billetter. Tårnet er fint fra bakken; det er ikke nødvendig med enda et betalt utsiktsdekk."
+    },
+    {
+      "id": "tokyo-roppongi",
+      "baseId": "tokyo",
+      "title": "Mori Art Museum, Wave UFO og utsikt i Roppongi",
+      "effort": "Halv dag, ca. 2–4 timer",
+      "corePlaceIds": [
+        "mori-art-museum"
+      ],
+      "optionalPlaceIds": [
+        "tokyo-tower"
+      ],
+      "logic": "Begynn med tidsbestemt museumsinngang, gjerne ved åpning for Wave UFO. Tokyo City View i etasjen under er et valgfritt tillegg. Tokyo Tower fra bakken kan passe etterpå. Museet kan velges i stedet for teamLab Borderless ved knapp tid.",
+      "watch": "Utstillingen slutter 28. mars 2027. Wave UFO kan ikke forhåndsreserveres; simuleringskuppelen er reservealternativ. Utsikten krever egen billett og vurderes etter vær. Unngå å låse begge museer og flere betalte utsiktspunkt på samme dag."
     },
     {
       "id": "tokyo-ghibli",

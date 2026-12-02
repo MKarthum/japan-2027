@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-22",
+  "updated": "2026-12-02",
   "bookingRadar": [
     {
       "priority": "Vurder senere",
@@ -83,6 +83,29 @@
       "why": "Tidsbillett er særlig nyttig i perioden med kirsebærblomstring når besøket kan være travelt.",
       "checked": "2026-10-03",
       "placeId": "himeji"
+    },
+    {
+      "priority": "Bør bestilles",
+      "when": "Når besøksdag er valgt; sjekk billettkalenderen",
+      "why": "Utstillingen slutter 28. mars 2027. Velg tidlig inngang hvis Wave UFO prioriteres. Ingen endring/refusjon; museumsbillett garanterer ikke kapselplass.",
+      "checked": "2026-12-02",
+      "placeId": "mori-art-museum"
+    },
+    {
+      "priority": "Viktig",
+      "when": "Samme dag kl. 10 eller 14 på museet",
+      "why": "Ingen forhåndsreservasjon. Begrenset kapasitet; les deltakerreglene før museumsbillett kjøpes.",
+      "checked": "2026-12-02",
+      "placeId": "mori-art-museum",
+      "optionId": "wave-ufo"
+    },
+    {
+      "priority": "Vurder senere",
+      "when": "Når marsprogram og besøksdag er klare",
+      "why": "Kombinasjonsbillett bekreftet til 14. februar 2027. Sjekk separat billett eller nytt tilbud.",
+      "checked": "2026-12-02",
+      "placeId": "mori-art-museum",
+      "optionId": "tokyo-city-view"
     }
   ],
   "transport": [
