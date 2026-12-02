@@ -293,7 +293,7 @@ function nav(active='', sources={}, leaf=null) {
 }
 
 function footer() {
-  document.querySelector('footer').innerHTML = `<div class="inner"><div><strong>Japan 2027</strong><br><span class="small">Reiseplan med priser, steder og praktiske kilder samlet på ett sted.</span><br><span id="footer-version" class="small footer-version"></span><br><span id="footer-fx" class="small footer-fx"></span></div><div class="footer-links"><a href="sources.html">Kilder</a><a href="privacy.html">Personvern</a></div></div>`;
+  document.querySelector('footer').innerHTML = `<div class="inner"><div><strong>Japan 2027</strong><br><span class="small">Reiseplan med priser, steder og praktiske kilder samlet på ett sted.</span><br><span id="footer-version" class="small footer-version"></span><br><span id="footer-fx" class="small footer-fx"></span></div><div class="footer-links"><a href="sources.html">Kilder</a><a href="privacy.html">Personvern</a><a href="https://github.com/MKarthum/japan-2027/blob/main/LICENSE.md">Rettigheter</a></div></div>`;
   Promise.all([json('data/site.json'),loadFx()]).then(([site,fx])=>{
     const version=document.getElementById('footer-version');
     if(version) version.textContent=`v${site.version} · Sist oppdatert ${site.released}`;

@@ -6,6 +6,10 @@ Offentlig planleggingsrepo for en mulig Japan-tur våren 2027. Nettsiden er en e
 
 > **Viktig:** Dette repoet er offentlig. Ikke legg inn private eller identifiserende opplysninger. Les `PUBLIC_DATA_POLICY.md` før du legger til eller endrer innhold.
 
+## Rettigheter
+
+Offentlig tilgjengelig for lesing og deling av lenker, ikke åpen kildekode. Alle rettigheter som tilhører prosjekteier, forbeholdes. Se [rettighetserklæringen](LICENSE.md) for omfang, lovlige unntak og tredjepartsinnhold.
+
 ## Nettside
 
 GitHub Pages publiserer fra repoet, og rotens `index.html` sender videre til `/docs/`.
@@ -221,4 +225,4 @@ Bruk ekte og presist relevant, lovlig gjenbrukbart foto først. Ikke bruk stedsb
 
 ### Offisielle bilder brukt ved omtale – v0.30.38 (26.10.2026)
 
-Vi erstattet **fire** KI-illustrasjoner: *Assassin’s Creed Shadows*, *Min nabo Totoro*, *Chihiro og heksene* og *Kikis budservice*. Ekte offisielle bilde-URL-er vises på temasider og oversiktskort; de er **ikke lastet ned til GitHub** eller gitt videre under repoets lisens. Ubisoft offentliggjør et Assassin’s Creed Shadows Fan Kit, med offisielle character-art/screenshot-ressurser, og har egne uttalelser om ikke-kommersiell fanomtale. Studio Ghibli sier uttrykkelig på sidene for filmstillbilder at bildene kan brukes innenfor rimelige rammer. Metadata lagrer begge deler, kilde, opphav, eksakt tillatelsesgrunnlag, dato og alt-tekst. Visningen krediterer dem som **stillbilder**, ikke som ordinære CC-fotografier; den lenker til bruksvilkårene. Besøkende må ikke tolke bildene som frie til egen bruk eller som offisielt samarbeid. De 22 gjenværende KI-illustrasjonene er lokalt lagret og merkes obligatorisk. Kilde- og rettighetsopplysninger eies av `docs/data/prep.json`.
+Vi erstattet **fire** KI-illustrasjoner: *Assassin’s Creed Shadows*, *Min nabo Totoro*, *Chihiro og heksene* og *Kikis budservice*. Ekte offisielle bilde-URL-er vises på temasider og oversiktskort; de er **ikke lastet ned til GitHub** eller gitt videre under noen prosjektlisens. Ubisoft offentliggjør et Assassin’s Creed Shadows Fan Kit, med offisielle character-art/screenshot-ressurser, og har egne uttalelser om ikke-kommersiell fanomtale. Studio Ghibli sier uttrykkelig på sidene for filmstillbilder at bildene kan brukes innenfor rimelige rammer. Metadata lagrer begge deler, kilde, opphav, eksakt tillatelsesgrunnlag, dato og alt-tekst. Visningen krediterer dem som **stillbilder**, ikke som ordinære CC-fotografier; den lenker til bruksvilkårene. Besøkende må ikke tolke bildene som frie til egen bruk eller som offisielt samarbeid. De 22 gjenværende KI-illustrasjonene er lokalt lagret og merkes obligatorisk. Kilde- og rettighetsopplysninger eies av `docs/data/prep.json`.
