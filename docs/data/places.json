@@ -1419,6 +1419,171 @@
     ]
   },
   {
+    "id": "mori-art-museum",
+    "name": "Mori Art Museum",
+    "area": "Tokyo",
+    "type": "museum",
+    "simple": "Futuristisk kunst, teknologi og hjernebølger i Roppongi",
+    "description": "Samtidskunst i 53. etasje i Roppongi Hills Mori Tower (6-10-1 Roppongi, Minato). Utstillingen Mariko Mori: All That Shines vises 31. oktober 2026 til 28. mars 2027 og utforsker science fiction, teknologi, natur og bevissthet. Wave UFO visualiserer deltakernes hjernebølger i en kapsel. Beregn 1,5–2 timer, mer ved ventetid. Åpent 10–22, tirsdager 10–17; siste inngang 30 minutter før stengetid. Gratis juniorguide på engelsk ved inngangen.",
+    "why": "Et tidsavgrenset alternativ til teamLab Borderless som kombinerer japansk samtidskunst og teknologi. Innendørs opplevelse med mulighet for utsikt fra etasjen under.",
+    "highlights": [
+      "Mariko Mori: All That Shines til 28. mars 2027",
+      "Wave UFO: begrenset kapasitet, registrering samme dag",
+      "Gratis juniorguide på engelsk",
+      "Tokyo City View i 52. etasje (egen billett)"
+    ],
+    "map": {
+      "lat": 35.6605056,
+      "lng": 139.7290667,
+      "showOnRouteMap": true
+    },
+    "image": {
+      "type": "licensed",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mori%20Art%20Museum%2C%20Roppongi%20Hills.jpg?width=1400",
+      "source": "https://commons.wikimedia.org/wiki/File:Mori_Art_Museum,_Roppongi_Hills.jpg",
+      "credit": "Natasha Ryan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Mori Art Museum i Roppongi Hills, arkivfoto fra 2006"
+    },
+    "links": [
+      {
+        "label": "Utstillingen",
+        "url": "https://www.mori.art.museum/en/exhibitions/marikomori/index.html",
+        "kind": "official"
+      },
+      {
+        "label": "Bestill dato og tid",
+        "url": "https://visit.mam-tcv-macg-hills.com/moriart50_ticket_inventory.html?CATEGORY_CD=0171",
+        "kind": "ticket"
+      },
+      {
+        "label": "Priser og besøksinformasjon",
+        "url": "https://www.mori.art.museum/en/exhibitions/marikomori/05/",
+        "kind": "info"
+      },
+      {
+        "label": "Wave UFO – deltakerregler",
+        "url": "https://www.mori.art.museum/en/exhibitions/marikomori/06/",
+        "kind": "info"
+      },
+      {
+        "label": "Billettvilkår",
+        "url": "https://visit.mam-tcv-macg-hills.com/ext/faq.html",
+        "kind": "info"
+      },
+      {
+        "label": "Tokyo City View",
+        "url": "https://tcv.roppongihills.com/en/",
+        "kind": "info"
+      }
+    ],
+    "price": {
+      "status": "fixed",
+      "standardFamilyRangeYen": [
+        5200,
+        5600
+      ],
+      "adultRangeYen": [
+        2600,
+        2800
+      ],
+      "childYen": 0,
+      "note": "Nettpris for to voksne og to barn til og med ungdomsskolealder. Voksen ¥2 600 hverdag / ¥2 800 helg og helligdag; skranke ¥2 800 / ¥3 000. Barn i denne kategorien gratis. Wave UFO inkludert ved ledig plass; utsiktsdekk ekstra.",
+      "checked": "2026-12-02",
+      "source": "https://www.mori.art.museum/en/exhibitions/marikomori/05/"
+    },
+    "experienceOptionsTitle": "Utstilling, Wave UFO og utsikt",
+    "experienceOptionsIntro": "Museet kan besøkes uten kapselen eller utsiktspunktet. Museumsbillett gir ikke reservert plass i Wave UFO.",
+    "experienceOptions": [
+      {
+        "id": "mariko-mori-exhibition",
+        "name": "Mariko Mori: All That Shines",
+        "kind": "Utstilling · 53. etasje",
+        "status": "Tidsbestemt billett anbefales",
+        "description": "Velg dato og tid i offisiell kalender. Billettproduktet dekker hele utstillingsperioden; faktisk tilgjengelighet må sjekkes. Drop-in ved ledig kapasitet. Registrer alle besøkende, også gratis barnekategori der den tilbys. Offisiell nettbestilling bruker konto og kredittkort. Ingen endring eller refusjon. Ved flere billetter kan papirbilletter måtte løses inn i 3. etasje; ta høyde for dette.",
+        "fit": "Beregn 1,5–2 timer. Gratis juniorguide på engelsk.",
+        "whenToCheck": "Når dagsprogrammet er klart; velg helst kl. 10 hvis Wave UFO prioriteres.",
+        "price": {
+          "note": "Museumspris som på kortet.",
+          "source": "https://www.mori.art.museum/en/exhibitions/marikomori/05/"
+        },
+        "links": [
+          {
+            "label": "Direkte billettbestilling",
+            "url": "https://visit.mam-tcv-macg-hills.com/moriart50_ticket_inventory.html?CATEGORY_CD=0171",
+            "kind": "info"
+          },
+          {
+            "label": "Billettvilkår",
+            "url": "https://visit.mam-tcv-macg-hills.com/ext/faq.html",
+            "kind": "info"
+          }
+        ],
+        "checked": "2026-12-02",
+        "areaLabel": "Roppongi Hills"
+      },
+      {
+        "id": "wave-ufo",
+        "name": "Wave UFO",
+        "kind": "Interaktiv kunst · hjernebølger",
+        "status": "Kun registrering på stedet",
+        "description": "Registrering foran verket i 53. etasje kl. 10 og 14. Økter kl. 11–14 og 15–18 (tirsdag til 17); maks 27 deltakere per tidsblokk, tre per økt. Førstemann til mølla, ingen forhåndsreservasjon. Ikke still i kø før registrering åpner. Økt 15–20 minutter. Minst 6 år; under 16 år med foresatt. Fire personer må deles i to grupper; andre gjester kan fylle gruppene. Maks 100 kg; trapp og lav inngang må kunne håndteres. Lukket rom, blinkende lys og elektroder; les helse- og sikkerhetsvilkår. Samtykke signeres. Sko, elektronikk og smykker tas av. Hjernebølger vises i sanntid, men lagres ikke ifølge museet.",
+        "fit": "Ved full kapasitet finnes en simuleringskuppel i samme galleri.",
+        "whenToCheck": "Les deltakerreglene før kjøp. Velg tidlig museumsinngang og beregn tid til to økter.",
+        "price": {
+          "note": "Inkludert ved ledig plass.",
+          "source": "https://www.mori.art.museum/en/exhibitions/marikomori/06/"
+        },
+        "links": [
+          {
+            "label": "Offisiell guide og deltakerregler",
+            "url": "https://www.mori.art.museum/en/exhibitions/marikomori/06/",
+            "kind": "info"
+          }
+        ],
+        "checked": "2026-12-02",
+        "areaLabel": "Mori Art Museum"
+      },
+      {
+        "id": "tokyo-city-view",
+        "name": "Tokyo City View",
+        "kind": "Innendørs utsiktsdekk · 52. etasje",
+        "status": "Separat billett",
+        "description": "Panorama mot Tokyo Tower. Kombinasjonsbilletten gjelder bare til 14. februar 2027; sjekk om nytt tilbud publiseres. Ellers separat billett.",
+        "fit": "Vurder på en klar dag, gjerne i skumringen; alternativ til betalt utsiktsdekk i Tokyo Tower.",
+        "whenToCheck": "Sjekk marsprogram, pris og eventuell ny kombinasjonsbillett før kjøp.",
+        "price": {
+          "note": "Ikke inkludert i museumsprisen.",
+          "source": "https://tcv.roppongihills.com/en/"
+        },
+        "links": [
+          {
+            "label": "Tokyo City View",
+            "url": "https://tcv.roppongihills.com/en/",
+            "kind": "info"
+          },
+          {
+            "label": "Kombinasjonsbillett",
+            "url": "https://www.mori.art.museum/en/exhibitions/marikomori/05/",
+            "kind": "info"
+          }
+        ],
+        "checked": "2026-12-02",
+        "areaLabel": "Roppongi Hills"
+      }
+    ],
+    "planInterest": "candidate",
+    "topics": [
+      "kultur",
+      "popkultur",
+      "byliv"
+    ],
+    "features": [
+      "innendors"
+    ]
+  },
+  {
     "id": "usj",
     "name": "Universal Studios Japan – Super Nintendo World",
     "area": "Osaka",

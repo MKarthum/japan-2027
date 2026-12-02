@@ -468,5 +468,40 @@
     "title": "JNTO – Japan Visitor Hotline",
     "url": "https://faq.japan-travel.jnto.go.jp/en/plan/hotline/",
     "use": "Offisiell oversikt over nødnummer og hjelpetilbud for reisende."
+  },
+  {
+    "title": "Mori Art Museum – Mariko Mori",
+    "url": "https://www.mori.art.museum/en/exhibitions/marikomori/index.html",
+    "use": "Utstillingens innhold og periode."
+  },
+  {
+    "title": "Mori Art Museum – Wave UFO",
+    "url": "https://www.mori.art.museum/en/exhibitions/marikomori/06/",
+    "use": "Registrering, kapasitet og deltakerregler."
+  },
+  {
+    "title": "Mori Art Museum – billettkalender",
+    "url": "https://visit.mam-tcv-macg-hills.com/moriart50_ticket_inventory.html?CATEGORY_CD=0171",
+    "use": "Dato- og tidsbestemte billetter."
+  },
+  {
+    "title": "Mori Art Museum – informasjon",
+    "url": "https://www.mori.art.museum/en/exhibitions/marikomori/05/",
+    "use": "Priser, juniorguide og kombinasjonsbillett."
+  },
+  {
+    "title": "Museum & Observatory Tickets – FAQ",
+    "url": "https://visit.mam-tcv-macg-hills.com/ext/faq.html",
+    "use": "Betaling, innløsning og vilkår."
+  },
+  {
+    "title": "Tokyo City View",
+    "url": "https://tcv.roppongihills.com/en/",
+    "use": "Utsiktsdekk."
+  },
+  {
+    "title": "Wikidata – Mori Art Museum",
+    "url": "https://www.wikidata.org/wiki/Q4410434",
+    "use": "Kartkoordinater."
   }
 ]
